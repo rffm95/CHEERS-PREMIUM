@@ -1434,25 +1434,6 @@
     "category": "wine"
   },
   {
-    "id": "bee-gui",
-    "name": {
-      "en": "Guinness",
-      "pt": "Guinness",
-      "es": "Guinness",
-      "fr": "Guinness"
-    },
-    "description": {
-      "en": "44cl.",
-      "pt": "44cl",
-      "es": "44cl",
-      "fr": "44cl"
-    },
-    "price": 5,
-    "category": "beers",
-    "image": "images/guinness-real.webp",
-    "imageKind": "photo"
-  },
-  {
     "id": "bee-gui-half",
     "name": {
       "en": "Guinness Half Pint",
