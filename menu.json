@@ -1453,6 +1453,44 @@
     "imageKind": "photo"
   },
   {
+    "id": "bee-gui-half",
+    "name": {
+      "en": "Guinness Half Pint",
+      "pt": "Guinness Half Pint",
+      "es": "Guinness Media Pinta",
+      "fr": "Guinness Demi-Pinte"
+    },
+    "description": {
+      "en": "28cl.",
+      "pt": "28cl",
+      "es": "28cl",
+      "fr": "28cl"
+    },
+    "price": 3.5,
+    "category": "beers",
+    "image": "images/guinness-real.webp",
+    "imageKind": "photo"
+  },
+  {
+    "id": "bee-gui-pint",
+    "name": {
+      "en": "Guinness Pint",
+      "pt": "Guinness Pint",
+      "es": "Guinness Pinta",
+      "fr": "Guinness Pinte"
+    },
+    "description": {
+      "en": "56cl.",
+      "pt": "56cl",
+      "es": "56cl",
+      "fr": "56cl"
+    },
+    "price": 6,
+    "category": "beers",
+    "image": "images/guinness-real.webp",
+    "imageKind": "photo"
+  },
+  {
     "id": "bee-fin-sag",
     "name": {
       "en": "Fino Sagres",
